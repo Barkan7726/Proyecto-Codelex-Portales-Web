@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codelex | Servicios de Limpieza Profesional</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">C</span>
+        <span class="logo__text">Codelex</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary btn--sm">Cotizar</a>
+    </div>
+  </header>
+
+  <section class="slider" aria-roledescription="carousel" aria-label="Servicios destacados">
+    <div class="slider__track">
+
+      <article class="slide is-active">
+        <img src="Imagenes Optimizadas/1.jpg" alt="Personal de limpieza desinfectando una sala de estar" />
+        <div class="slide__card">
+          <h2>Limpieza residencial a tu medida</h2>
+          <a href="#contacto" class="btn btn--primary">Solicitar cotización</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="Imagenes Optimizadas/2.jpg" alt="Equipo limpiando una oficina moderna" />
+        <div class="slide__card">
+          <h2>Oficinas y locales impecables</h2>
+          <a href="#servicios" class="btn btn--primary">Ver servicios</a>
+        </div>
+      </article>
+
+      <article class="slide">
+        <img src="Imagenes Optimizadas/3.jpg" alt="Limpieza profunda de alfombras y tapicería" />
+        <div class="slide__card">
+          <h2>Limpieza profunda garantizada</h2>
+          <a href="#contacto" class="btn btn--primary">Contáctanos</a>
+        </div>
+      </article>
+
+    </div>
+
+    <button class="slider__btn slider__btn--prev" type="button" aria-label="Slide anterior">&lt;</button>
+    <button class="slider__btn slider__btn--next" type="button" aria-label="Slide siguiente">&gt;</button>
+    <div class="slider__dots"></div>
+  </section>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="hero__badge">Limpieza profesional para tu hogar y empresa</span>
+        <h1 class="hero__title">
+          Un espacio limpio,<br />
+          <span class="hero__title--accent">una vida más plena.</span>
+        </h1>
+        <p class="hero__text">
+          En Codelex ofrecemos servicios de limpieza confiables, rápidos y con
+          atención al detalle. Nos encargamos de tu espacio para que tú puedas
+          encargarte de lo que importa.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary">Solicitar cotización</a>
+          <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <strong>+500</strong>
+            <span>Clientes felices</span>
+          </div>
+          <div class="stat">
+            <strong>+30 años</strong>
+            <span>De experiencia</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Garantizado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__panel">
+        <div class="panel-card panel-card--main">
+          <div class="panel-card__icon">✨</div>
+          <h3>Brillo garantizado</h3>
+          <p>Si no quedas satisfecho, volvemos a limpiar sin costo extra.</p>
+        </div>
+
+        <div class="panel-card panel-card--float panel-card--top">
+          <span class="dot"></span>
+          <p><strong>Limpieza profunda</strong><br />Residencial y comercial</p>
+        </div>
+
+        <div class="panel-card panel-card--float panel-card--bottom">
+          <span class="check">✓</span>
+          <p><strong>Personal verificado</strong><br />Y asegurado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Nuestros servicios</span>
+        <h2>Todo lo que tu espacio necesita</h2>
+        <p>Soluciones de limpieza adaptadas a cada tipo de espacio y necesidad.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-servicio="residencial">
+          <div class="card__icon">🏠</div>
+          <h3>Limpieza residencial</h3>
+          <p>Casas y departamentos limpios, frescos y listos para disfrutar.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+
+        <article class="card" data-servicio="comercial">
+          <div class="card__icon">🏢</div>
+          <h3>Limpieza comercial</h3>
+          <p>Oficinas y locales con imagen impecable para tus clientes.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+
+        <article class="card" data-servicio="profunda">
+          <div class="card__icon">🧽</div>
+          <h3>Limpieza profunda</h3>
+          <p>Desinfección completa de cada rincón, incluso los olvidados.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+
+        <article class="card" data-servicio="vidrios">
+          <div class="card__icon">🪟</div>
+          <h3>Vidrios y fachadas</h3>
+          <p>Cristales transparentes y superficies sin una sola mancha.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+
+        <article class="card" data-servicio="tapiceria">
+          <div class="card__icon">🛋️</div>
+          <h3>Tapicería y alfombras</h3>
+          <p>Lavado que devuelve la vida y el color a tus muebles.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+
+        <article class="card" data-servicio="desinfeccion">
+          <div class="card__icon">🧴</div>
+          <h3>Desinfección</h3>
+          <p>Productos seguros que eliminan gérmenes y malos olores.</p>
+          <button type="button" class="card__more">Ver detalles →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="nosotros">
+    <div class="container about">
+      <div class="about__text">
+        <span class="eyebrow">Sobre Codelex</span>
+        <h2>Más que limpieza, tranquilidad.</h2>
+        <p>
+          Somos un equipo apasionado por el detalle. Desde hace 8 años ayudamos a
+          familias y empresas a mantener espacios impecables, con procesos
+          eficientes y productos de calidad.
+        </p>
+        <ul class="checklist">
+          <li>Personal capacitado y verificado</li>
+          <li>Productos amigables con el medio ambiente</li>
+          <li>Horarios flexibles a tu medida</li>
+          <li>Garantía de satisfacción en cada visita</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="container contact__inner">
+
+      <div class="contact__info">
+        <span class="eyebrow eyebrow--light">Contáctanos</span>
+        <h2>¿Listo para un espacio impecable?</h2>
+        <p>Escríbenos y recibe una cotización sin compromiso en menos de 24 horas.</p>
+      </div>
+
+      <form class="form" id="frmContacto" novalidate>
+        <h3 class="form__title">Solicita tu cotización</h3>
+
+        <div class="form__group">
+          <label for="nombre" title="Nombre completo">Nombre completo:</label>
+          <input
+            type="text" name="nombre" id="nombre"
+            placeholder="Ej. Ana López"
+            minlength="3" maxlength="60"
+            pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ\s'.\-]+"
+            autocomplete="name" required
+            aria-describedby="error-nombre"
+          />
+          <p class="form__error" id="error-nombre"></p>
+        </div>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label for="email" title="Correo electrónico">Correo electrónico:</label>
+            <input
+              type="email" name="email" id="email"
+              placeholder="tucorreo@ejemplo.com"
+              maxlength="80" autocomplete="email" required
+              aria-describedby="error-email"
+            />
+            <p class="form__error" id="error-email"></p>
+          </div>
+
+          <div class="form__group">
+            <label for="telefono" title="Número de teléfono">Teléfono:</label>
+            <input
+              type="tel" name="telefono" id="telefono"
+              placeholder="+505 8888 8888"
+              pattern="\+?[0-9\s\-]{8,15}" maxlength="20"
+              autocomplete="tel" required
+              aria-describedby="error-telefono"
+            />
+            <p class="form__error" id="error-telefono"></p>
+          </div>
+        </div>
+
+        <fieldset class="form__fieldset">
+          <legend>Tipo de espacio</legend>
+          <div class="form__options">
+            <label for="rdbHogar">
+              <input type="radio" name="espacio" value="Hogar" id="rdbHogar" required />
+              Hogar
+            </label>
+            <label for="rdbEmpresa">
+              <input type="radio" name="espacio" value="Empresa" id="rdbEmpresa" />
+              Empresa
+            </label>
+          </div>
+          <p class="form__error" id="error-espacio"></p>
+        </fieldset>
+
+        <div class="form__group">
+          <label for="cmbServicio" title="Servicio de interés">Servicio de interés:</label>
+          <select id="cmbServicio" name="servicio" required aria-describedby="error-servicio">
+            <option value="">Seleccione un servicio</option>
+            <option value="Limpieza residencial">Limpieza residencial</option>
+            <option value="Limpieza comercial">Limpieza comercial</option>
+            <option value="Limpieza profunda">Limpieza profunda</option>
+            <option value="Vidrios y fachadas">Vidrios y fachadas</option>
+            <option value="Tapicería y alfombras">Tapicería y alfombras</option>
+            <option value="Desinfección">Desinfección</option>
+          </select>
+          <p class="form__error" id="error-servicio"></p>
+        </div>
+
+        <div class="form__group">
+          <label for="txtMensaje" title="Mensaje">Mensaje:</label>
+          <textarea
+            name="mensaje" id="txtMensaje" rows="4"
+            placeholder="Cuéntanos qué necesitas limpiar, el tamaño del espacio y cuándo lo necesitas."
+            minlength="10" maxlength="500" required
+            aria-describedby="error-mensaje"
+          ></textarea>
+          <p class="form__error" id="error-mensaje"></p>
+        </div>
+
+        <div class="form__hp" aria-hidden="true">
+          <label for="sitio">No llenar este campo</label>
+          <input type="text" id="sitio" name="sitio" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form__buttons">
+          <button type="submit" name="btnEnviar" id="btnEnviar" class="btn btn--primary">Enviar mensaje</button>
+          <button type="reset" id="btnBorrar" class="btn btn--ghost">Limpiar</button>
+        </div>
+        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <dialog class="modal" id="modalServicio" aria-labelledby="modalTitulo">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="modalCerrar" aria-label="Cerrar ventana">&times;</button>
+      <div class="modal__icon" id="modalIcono"></div>
+      <h3 id="modalTitulo"></h3>
+      <p class="modal__desc" id="modalDescripcion"></p>
+      <h4>Qué incluye</h4>
+      <ul class="checklist checklist--modal" id="modalLista"></ul>
+      <p class="modal__ideal"><strong>Ideal para:</strong> <span id="modalIdeal"></span></p>
+      <a href="#contacto" class="btn btn--primary modal__cta" id="modalCotizar">Solicitar cotización</a>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__mark">C</span>
+          <span class="logo__text">Codelex</span>
+        </a>
+        <p>Servicios de limpieza profesional para hogares y empresas.</p>
+      </div>
+
+      
+
+      <div class="footer__links">
+        <h4>Horario</h4>
+        <p>Lun – Vie: 8:00 – 18:00</p>
+        <p>Sábado: 8:00 – 14:00</p>
+        <p>Domingo: Cerrado</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Codelex. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="whatsapp" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="34" height="34" fill="none">
+      <path d="M16 3.5a12.5 12.5 0 0 0-10.7 19L3.5 28.5l6.2-1.7A12.5 12.5 0 1 0 16 3.5z" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+      <path transform="translate(7.6 7.4) scale(0.7)" fill="#fff" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </div>
+
+  <script src="slider.js" defer></script>
+  <script src="servicios.js" defer></script>
+  <script src="form.js" defer></script>
+</body>
+</html>
